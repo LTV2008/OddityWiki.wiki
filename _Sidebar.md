@@ -5,4 +5,5 @@ Navigation
 Encyclopedic Rejects
 <br>
 * [Test Page](https://github.com/LTV2008/OddityWiki/wiki/test)
+* [Oopdreams Software Inc.](https://github.com/LTV2008/OddityWiki/wiki/Oopdreams-Software-Inc.)
  
